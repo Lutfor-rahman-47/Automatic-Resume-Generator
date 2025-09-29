@@ -1,0 +1,214 @@
+
+.my-img{
+    border-radius: 50%;
+}
+.background{
+    background-color: lightgrey;
+}
+#cv-title{
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    color: deeppink;
+    transition: color 0.3s;
+}
+
+.container{
+    padding: 20px;
+    background-color:aqua;
+}
+#cv-title{
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    color: deeppink;
+}
+ /*Hide the cv template initially*/
+#cv-template{
+    display: none;
+}
+#fullNameLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#fullName{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    
+    border-radius: 10px;
+}
+#contactFieldLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#phoneNumber{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#emailFieldLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#emailAddress{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#addressFieldLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#contactField{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#SPHOTO
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#imgField{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#fbFieldLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#fbField{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#linkedinFieldLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#linkedinField{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#githubFieldLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#githubField{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#InstagramFieldLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#InstagramField{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#ObjectiveLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#Objective{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#workExperienceLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#workExperience{
+    font-size: 20px;
+    font-weight: bold;
+    color:brown;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#eqLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#eq{
+    font-size: 20px;
+    font-weight: bold;
+    color:blue;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#AcademicQualifications{
+    font-size: 20px;
+    font-weight: bold;
+    color:brown;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+#sLabel
+{
+    font-size: 25px;
+    font-weight: bold;
+    color:blue;
+}
+#skills{
+    font-size: 20px;
+    font-weight: bold;
+    color:brown;
+    box-shadow: inset;
+    border-radius: 10px;
+}
+.btn{
+    font-size: 20px;
+    font-weight: bold;
+    color:chartreuse;
+    box-shadow: inset;
+    border-radius: 10px;
+    background-color: blue;
+}
